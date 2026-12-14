@@ -291,7 +291,7 @@ void mktab(void)
     else
     {
       pair |= dx << 8;
-      fprintf(ftab, "DXPAIR(0x%04X)%s\n", pair, ((c + 1 < cstop) ? "," : ""));
+      fprintf(ftab, "DXPAIR(0x%04X)%s\n", pair, ((c + 1 <= cstop) ? "," : ""));
     }
     pair_idx ^= 1;
   }
